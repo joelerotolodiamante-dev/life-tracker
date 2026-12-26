@@ -1,0 +1,29 @@
+{
+  "name": "life-tracker",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "NAPI_RS_FORCE_WASI=true cf dev",
+    "build": "NAPI_RS_FORCE_WASI=true cf build",
+    "typecheck": "tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.worker.json"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.0.0",
+    "better-auth": "^1.7.31",
+    "lucide-react": "^1.96.0",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0",
+    "@cloudflare/workers-types": "latest",
+    "@rolldown/binding-wasm32-wasi": "1.5.1",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "cf": "latest",
+    "typescript": "latest",
+    "vite": "^8.0.0"
+  }
+}
